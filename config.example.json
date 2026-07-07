@@ -1,0 +1,6 @@
+{
+  "base_url": "https://your-domain.atlassian.net",
+  "email_env": "JIRA_EMAIL",
+  "api_token_env": "JIRA_API_TOKEN",
+  "api_token_file": "~/.openclaw/credentials/jira_api_token.txt"
+}
